@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>html { background: #070808; color-scheme: dark; }</style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#070808" />
+    <title>Personal stats — Jagadjith U</title>
+    <script>
+      if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
+        sessionStorage.removeItem('portfolio-stats-return');
+        sessionStorage.removeItem('portfolio-page-entry');
+        location.replace('index.html');
+      }
+    </script>
+    <link rel="stylesheet" href="page-transitions.css?v=20261130-continuous" />
+    <script src="page-transitions.js?v=20261130-stats-home"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="personal-stats.css?v=20261130-stable-width" />
+    <link rel="stylesheet" href="cursor.css?v=20261130-continuous-pointer" />
+    <link rel="stylesheet" href="typing-test.css?v=20261201-finished-caret" />
+  </head>
+  <body>
+    <header class="sheet-header">
+      <a class="brand" href="index.html#home" aria-label="Go to homepage" data-page-transition="portfolio" data-return-section="home">JJ</a>
+      <a class="back-link" href="index.html" data-page-transition="portfolio">Back to portfolio</a>
+    </header>
+    <main>
+      <div class="sheet-intro">
+        <h1>Personal <em>stats.</em></h1>
+        <p>Skills, fitness, and what I’m learning.</p>
+      </div>
+      <section class="stats-grid" aria-label="Current personal stats">
+        <article class="stat stat--wide"><h2>Typing speed <button class="typing-launch" type="button" aria-haspopup="dialog">Try it <span aria-hidden="true">↗</span></button></h2><div class="stat-measure"><strong>89</strong><span>words / minute</span></div><p class="stat-note">Accuracy <span>100%</span></p></article>
+        <article class="stat"><h2>100 m sprint</h2><div class="stat-measure"><strong>N/A</strong><span>seconds</span></div></article>
+        <article class="stat"><h2>Longest run</h2><div class="stat-measure"><strong>3.5</strong><span>kilometres</span></div></article>
+        <article class="stat"><h2>Push-ups</h2><div class="stat-measure"><strong>25</strong><span>consecutive reps</span></div></article>
+        <article class="stat"><h2>Pull-ups</h2><div class="stat-measure"><strong>5</strong><span>consecutive reps</span></div></article>
+        <article class="stat"><h2>Plank</h2><div class="stat-measure"><strong>1:30</strong><span>minutes : seconds</span></div></article>
+        <article class="stat"><h2>Football keep-ups</h2><div class="stat-measure"><strong>50</strong><span>consecutive touches</span></div></article>
+        <article class="stat"><h2>Projects completed</h2><div class="stat-measure"><strong>6</strong><span>completed projects</span></div></article>
+        <article class="stat"><h2>Books finished</h2><div class="stat-measure"><strong>7</strong><span>books</span></div></article>
+        <article class="stat stat--wide stat--learning"><h2>Currently learning</h2><div class="stat-measure"><strong>Advanced Embedded C</strong><span>current focus</span></div></article>
+      </section>
+      <footer class="sheet-footer"><span>A snapshot of where I am now.</span><span>Jagadjith U / Personal</span></footer>
+    </main>
+    <dialog class="typing-test" aria-labelledby="typing-title">
+      <div class="typing-panel">
+        <header class="typing-header"><span>PERSONAL STATS / A SMALL CHALLENGE</span><button class="typing-close" type="button" aria-label="Close typing test">×</button></header>
+        <h2 id="typing-title">Your turn<em>.</em></h2>
+        <p class="typing-intro">A short passage. No time limit.</p>
+        <div class="typing-metrics-slot"><div class="typing-metrics" aria-label="Typing results"><div><strong id="typing-progress">0%</strong><span>complete</span></div><div><strong id="typing-wpm">0</strong><span>WPM</span></div><div><strong id="typing-accuracy">—</strong><span>accuracy</span></div></div></div>
+        <div class="typing-surface">
+          <p class="typing-passage" aria-hidden="true"></p>
+          <span class="typing-caret" aria-hidden="true"></span>
+          <label class="typing-label" for="typing-input">Type the passage shown. There is no time limit.</label>
+          <textarea id="typing-input" rows="2" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="Start typing here…" aria-describedby="typing-reference typing-status"></textarea>
+          <p id="typing-reference" class="typing-sr"></p>
+          <div class="typing-start-layer"><button class="typing-start" type="button">Ready?</button></div>
+          <div class="typing-result-layer" hidden><div class="typing-result-action"></div></div>
+        </div>
+        <p id="typing-status" class="typing-status" role="status">Select Ready? to reveal the passage.</p>
+        <footer class="typing-footer"><button class="typing-restart" type="button">Start again ↻</button><a class="typing-contact" href="mailto:jagadjithu@gmail.com?subject=Let%27s%20talk">Let’s talk <span aria-hidden="true">↗</span></a></footer>
+      </div>
+    </dialog>
+    <script src="typing-test.js?v=20261201-finished-caret"></script>
+    <script src="personal-stats.js?v=20261130-colour-continuity"></script>
+    <script src="cursor.js?v=20261130-phone-polish"></script>
+  </body>
+</html>

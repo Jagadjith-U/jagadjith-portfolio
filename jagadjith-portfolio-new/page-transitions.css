@@ -1,0 +1,15 @@
+:root { color-scheme: dark; background: #070808; }
+html::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 2147483646;
+  background: #070808;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 320ms cubic-bezier(.22,.61,.36,1), visibility 0s 320ms;
+}
+html.is-page-entering::after { opacity: 1; visibility: visible; pointer-events: auto; transition: none; }
+html.is-page-leaving::after { opacity: 1; visibility: visible; pointer-events: auto; transition: opacity 220ms ease-in-out; }
+@media (prefers-reduced-motion: reduce) { html::after, html.is-page-leaving::after { transition: none; } }

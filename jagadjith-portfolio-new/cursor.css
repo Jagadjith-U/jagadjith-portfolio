@@ -1,0 +1,29 @@
+/* One persistent pointer keeps its shape, hotspot and colour sweep continuous. */
+@media (hover:hover) and (pointer:fine) {
+  html.has-portfolio-cursor,
+  .has-portfolio-cursor body,
+  .has-portfolio-cursor body * { cursor:var(--portfolio-cursor),auto!important; }
+  .has-portfolio-cursor a,
+  .has-portfolio-cursor button,
+  .has-portfolio-cursor [role='button'] { cursor:var(--portfolio-cursor),pointer!important; }
+  .has-portfolio-cursor textarea,
+  .has-portfolio-cursor input:not([type='button']):not([type='submit']):not([type='checkbox']):not([type='radio']),
+  .has-portfolio-cursor [contenteditable='true'] { cursor:text!important; }
+  .has-portfolio-cursor :disabled,
+  .has-portfolio-cursor [aria-disabled='true'] { cursor:not-allowed!important; }
+}
+.portfolio-pointer { position:fixed; inset:0 auto auto 0; width:26px; height:30px; margin:0; padding:0; border:0; background:transparent; overflow:visible; pointer-events:none!important; z-index:2147483647; will-change:transform; }
+.portfolio-pointer::backdrop { background:transparent; pointer-events:none; }
+.portfolio-pointer canvas { display:block; width:26px; height:30px; }
+@media (hover:hover) and (pointer:fine) {
+  html.has-portfolio-cursor.has-drawn-cursor,
+  .has-portfolio-cursor.has-drawn-cursor body,
+  .has-portfolio-cursor.has-drawn-cursor body * { cursor:none!important; }
+}
+.cursor-click-rays {
+  position:fixed; inset:auto; width:48px; height:48px; margin:0; padding:0;
+  overflow:visible; border:0; background:transparent; color:rgb(var(--cursor-rgb,66 174 190));
+  pointer-events:none!important; z-index:2147483647; transform-origin:24px 24px;
+}
+.cursor-click-rays::backdrop { background:transparent; pointer-events:none; }
+.cursor-click-rays svg { width:48px; height:48px; overflow:visible; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; }

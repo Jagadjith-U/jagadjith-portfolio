@@ -1,0 +1,43 @@
+.suitcase-game-panel { padding:clamp(18px,3vw,28px); }
+.suitcase-game-intro { margin:0;color:#f5f4f080;font-size:14px;line-height:1.6;max-width:65ch; }
+.suitcase-game-field { position:relative;container-type:inline-size;width:min(100%,calc(max(220px,100svh - 340px)*1.66667),800px);aspect-ratio:800/480;margin:20px auto 16px;isolation:isolate;border-radius:12px;touch-action:pan-y; }
+.suitcase-game-map { display:block;width:100%;height:100%;overflow:visible; }
+.sg-grid path { fill:none;stroke:rgb(var(--game-accent) / .055);stroke-width:1; }
+#suitcase-game-grid path { fill:none;stroke:rgb(var(--game-accent) / .06);stroke-width:1; }
+.sg-boundary { fill:none;stroke:rgb(var(--game-accent) / .16);stroke-width:1; }
+.sg-obstacle-base { fill:#282922;stroke:#716d5680;stroke-width:1.5; }
+.sg-box-detail { fill:none;stroke:#aaa18265;stroke-width:1.5;stroke-linecap:round; }
+.sg-planter { fill:#1b2820;stroke:#5a756080;stroke-width:1.5; }
+.sg-leaf { fill:#4d6b4d;stroke:#7b967b80;stroke-width:1; }
+.suitcase-game-route { fill:none;stroke:rgb(var(--game-accent) / .2);stroke-width:1.5;stroke-dasharray:5 7;stroke-linecap:round; }
+.suitcase-game-trail { fill:none;stroke:rgb(var(--game-accent) / .7);stroke-width:2;stroke-linecap:round;stroke-linejoin:round; }
+.sg-shadow { fill:#0003; }
+.sg-handle { fill:none;stroke:rgb(var(--game-accent) / .8);stroke-width:4;stroke-linejoin:round; }
+.sg-case { fill:#142522;stroke:rgb(var(--game-accent) / .85);stroke-width:2; }
+.sg-case-detail { fill:none;stroke:rgb(var(--game-accent) / .25);stroke-width:2;stroke-linecap:round; }
+.sg-wheel { fill:#0a1010;stroke:rgb(var(--game-accent) / .65);stroke-width:1.5; }
+.sg-led { fill:rgb(var(--game-accent) / .5); }
+.suitcase-game.is-moving .sg-led,.suitcase-game.is-arrived .sg-led { fill:#c9e6cb; }
+.suitcase-game-phone { position:absolute;display:grid;place-items:center;transform:translate(-50%,-50%);width:7%;height:18%;min-width:44px;min-height:44px;padding:0;border:0;background:none;touch-action:none;user-select:none;cursor:grab;transition:left 220ms ease,top 220ms ease; }
+.suitcase-game-phone svg { position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:block;width:7cqw;height:10.75cqw;overflow:visible; }
+.sg-phone-body { fill:#101819;stroke:#8b9c9590;stroke-width:1.4; }
+.sg-phone-screen { fill:#1b2927;stroke:#8b9c9518;stroke-width:.7;transition:fill 300ms ease,stroke 300ms ease; }
+.sg-phone-speaker { stroke:#8b9c9560;stroke-width:1.5;stroke-linecap:round; }
+.sg-phone-home { fill:#8b9c9570; }
+.sg-phone-link { fill:none;stroke:#e4f2e6;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:0;transition:opacity 240ms ease; }
+.suitcase-game.is-moving .sg-phone-screen,.suitcase-game.is-arrived .sg-phone-screen { fill:rgb(var(--game-accent) / .65);stroke:rgb(var(--game-accent)); }
+.suitcase-game.is-arrived .sg-phone-link { opacity:1; }
+.suitcase-game.is-invalid .sg-phone-body { stroke:#df9e8b; }
+.suitcase-game.is-invalid .sg-phone-screen { fill:#603f35; }
+.suitcase-game.is-dragging .suitcase-game-phone { cursor:grabbing;transition:none; }
+.suitcase-game-phone:disabled { opacity:1; }
+.suitcase-game-bottom { display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:10px;border-top:1px solid #f5f4f018; }
+.suitcase-game-status { margin:0;color:#f5f4f08a;font-size:13px;line-height:1.6; }
+.suitcase-game-actions { display:flex;gap:25px;align-items:center; }
+.suitcase-game-start,.suitcase-game-reset { min-height:44px;padding:0;border:0;background:none;font:14px 'Space Grotesk',Arial,sans-serif;color:#f5f4f0;cursor:pointer;white-space:nowrap; }
+.suitcase-game-start span { color:rgb(var(--game-accent));margin-left:8px; }
+.suitcase-game-start:disabled { opacity:.35; }
+.suitcase-game-reset { font-size:12px;color:#f5f4f070; }
+.suitcase-game-note { margin:8px 0 0;font-size:10px;color:#f5f4f04d;line-height:1.6; }
+.suitcase-game.is-arrived .suitcase-game-status { color:rgb(var(--game-accent)); }
+@media(max-width:600px) { .suitcase-game h2 { font-size:28px; }.suitcase-game-intro { font-size:13px; }.suitcase-game-field { width:100%;margin:24px auto; }.suitcase-game-bottom { display:block; }.suitcase-game-status { min-height:42px;font-size:12px; }.suitcase-game-actions { justify-content:space-between; }.suitcase-game-note { font-size:10px; } }

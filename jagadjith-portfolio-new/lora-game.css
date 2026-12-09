@@ -1,0 +1,66 @@
+.lora-game-launch { color:rgb(var(--active-rgb) / .85); }
+.lora-game-panel { padding:clamp(20px,3vw,28px); }
+.lora-game-intro { margin:0;color:#f5f4f080;font-size:14px;line-height:1.6; }
+.lora-game-scene { position:relative;width:min(100%,calc(max(240px,100svh - 330px)*1.90476),800px);aspect-ratio:800/420;margin:18px auto 12px; }
+.lora-game-landscape { display:block;width:100%;height:100%;overflow:hidden; }
+.lora-distant-hill { fill:rgb(var(--game-accent) / .035);stroke:rgb(var(--game-accent) / .11);stroke-width:1;stroke-linejoin:round; }
+.lora-hill { fill:#18211f;stroke:rgb(var(--game-accent) / .25);stroke-width:1.2;stroke-linejoin:round; }
+.lora-ground { fill:#101916;stroke:rgb(var(--game-accent) / .16);stroke-width:1; }
+.lora-contour { fill:none;stroke:rgb(var(--game-accent) / .1);stroke-width:1; }
+.lora-cloud { fill:none;stroke:#f5f4f020;stroke-width:2;stroke-linecap:round; }
+.lora-sun { fill:rgb(var(--game-accent) / .06);stroke:rgb(var(--game-accent) / .22);stroke-width:1; }
+.lora-tree { fill:#1c2b26;stroke:#42594b;stroke-width:1.5;stroke-linejoin:round; }
+.lora-skin,.lora-neck { fill:#ad7854; }
+.lora-hair { fill:#343c39; }
+.lora-face { fill:#352b22; }
+.lora-shirt { fill:rgb(var(--game-accent) / .45);stroke:rgb(var(--game-accent) / .8);stroke-width:1; }
+.lora-traveller--hill .lora-shirt { fill:#a994704d;stroke:#b29e7880; }
+.lora-arm { fill:none;stroke:#ad7854;stroke-width:8;stroke-linecap:round;stroke-linejoin:round; }
+.lora-trousers { fill:#263033;stroke:#506061;stroke-width:1; }
+.lora-boots { fill:#101719;stroke:#627171;stroke-width:1; }
+.lora-worried,.lora-relieved,.lora-friendly { fill:none;stroke:#593b2b;stroke-width:1.5;stroke-linecap:round;transition:opacity 300ms ease; }
+.lora-relieved { opacity:0; }
+.lora-game.is-relieved .lora-worried { opacity:0; }
+.lora-game.is-relieved .lora-relieved { opacity:1; }
+.lora-game-route { fill:none;stroke:rgb(var(--game-accent) / .4);stroke-width:1.2;stroke-dasharray:4 8;opacity:0;transition:opacity 400ms ease; }
+.lora-game.is-connected .lora-game-route { opacity:1; }
+.lora-game-packet { fill:#f5f4f0;opacity:0; }
+.lora-game-scene.is-hill-sending .lora-game-packet--hill,.lora-game-scene.is-ground-sending .lora-game-packet--ground { opacity:1; }
+.lora-game-device { position:absolute;display:grid;place-items:center;width:40px;height:54px;transform:translate(-50%,-50%);padding:8px 7px;border:1px solid #f5f4f04d;border-radius:7px;background:#111718;color:#f5f4f066;cursor:pointer;transition:border-color 220ms ease,color 220ms ease,background 220ms ease; }
+.lora-game-device::before { content:'';position:absolute;width:2px;height:13px;left:calc(50% - 1px);bottom:100%;background:#647573;border-radius:2px 2px 0 0; }
+.lora-game-device i { position:absolute;right:5px;top:5px;width:4px;height:4px;background:#f5f4f030;border-radius:50%; }
+.lora-game-device svg { width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round; }
+.lora-game-device span { position:absolute;left:50%;top:calc(100% + 8px);transform:translateX(-50%);color:#f5f4f070;font-size:10px;white-space:nowrap; }
+.lora-game-device--hill { left:33.75%;top:38.81%; }
+.lora-game-device--ground { left:81.25%;top:75.24%; }
+.lora-game-device[aria-pressed=true] { color:rgb(var(--game-accent));border-color:rgb(var(--game-accent) / .8);background:#121e1d; }
+.lora-game-device[aria-pressed=true] i { background:rgb(var(--game-accent));box-shadow:0 0 7px rgb(var(--game-accent) / .35); }
+.lora-game-device:not(:disabled):hover { border-color:rgb(var(--game-accent));color:#f5f4f0; }
+.lora-game-device:disabled { opacity:1; }
+.lora-game-speech { position:absolute;max-width:40%;padding:12px 15px;border:1px solid rgb(var(--game-accent) / .25);border-radius:12px;background:#0b0e0ef5;opacity:0;transform:translateY(5px);transition:opacity 260ms ease,transform 260ms ease;pointer-events:none; }
+.lora-game-speech.is-visible { opacity:1;transform:none; }
+.lora-game-speech--hill { left:4%;top:1%; }
+.lora-game-speech--ground { right:3%;top:42%; }
+.lora-game-speech > span { color:rgb(var(--game-accent) / .8);font-size:8px;letter-spacing:.12em; }
+.lora-game-speech p { margin:5px 0 0;color:#f5f4f0d0;font-size:14px;line-height:1.5; }
+.lora-game-footer { display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid #f5f4f018;padding-top:10px; }
+.lora-game-status { margin:0;min-height:36px;display:flex;align-items:center;color:#f5f4f08a;font-size:13px;line-height:1.6; }
+.lora-game-replay { min-height:44px;flex:0 0 auto;padding:0;border:0;background:none;color:#f5f4f090;font:12px 'Space Grotesk',Arial,sans-serif;cursor:pointer; }
+.lora-game-replay:hover { color:#f5f4f0; }
+.lora-game-note { display:block;margin-top:6px;color:#f5f4f045;font-size:10px; }
+.lora-game.is-relieved .lora-game-status { color:rgb(var(--game-accent)); }
+@media(max-width:600px) {
+  .lora-game h2 { max-width:270px;line-height:1.12;font-size:27px; }
+  .lora-game-intro { max-width:30ch;font-size:13px; }
+  .lora-game-scene { width:100%;aspect-ratio:600/420;margin-top:48px;margin-bottom:20px; }
+  .lora-game-device { width:34px;height:44px;padding:6px; }
+  .lora-game-device--hill { left:28.3333%; }
+  .lora-game-device--ground { left:91.6667%; }
+  .lora-game-speech { max-width:55%;padding:9px 11px; }
+  .lora-game-speech p { font-size:12px; }
+  .lora-game-speech--hill { left:0;top:-16%; }
+  .lora-game-speech--ground { right:0;top:24%; }
+  .lora-game-footer { gap:12px; }
+  .lora-game-status { font-size:12px;min-height:44px; }
+}
+@media(prefers-reduced-motion:reduce) { .lora-game-packet { display:none; } }
